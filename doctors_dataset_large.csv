@@ -1,0 +1,21 @@
+DoctorID,Name,Specialization,Qualification,Experience (Years),Contact,Hospital/Clinic,City,Address,Availability,Consultation Type
+1,Dr. Priya Sharma,Cardiologist,MD,12,9876543210,Apollo Hospital,Hyderabad,"Jubilee Hills, Hyderabad",Mon-Fri 10AM-2PM,Both
+2,Dr. Ramesh Rao,Dentist,BDS,8,9123456780,Smile Dental Care,Hyderabad,"Banjara Hills, Hyderabad",Mon-Sat 9AM-1PM,In-person
+3,Dr. Anita Verma,Orthopedic,MS Ortho,15,9012345678,Fortis Hospital,Bangalore,"MG Road, Bangalore",Tue-Fri 5PM-8PM,Both
+4,Dr. Suresh Kumar,Dermatologist,MD,10,9988776655,SkinCare Clinic,Chennai,"T Nagar, Chennai",Mon-Sat 11AM-3PM,Online
+5,Dr. Kavya Iyer,Pediatrician,MD Pediatrics,7,9090909090,Rainbow Hospital,Chennai,"Anna Nagar, Chennai",Mon-Fri 10AM-1PM,In-person
+6,Dr. Arjun Singh,General Physician,MBBS,5,9871234560,City Clinic,Bangalore,"Indiranagar, Bangalore",Daily 6PM-9PM,Both
+7,Dr. Neha Kapoor,Gynecologist,MD Gynecology,14,9812345670,Motherhood Hospital,Mumbai,"Andheri West, Mumbai",Mon-Sat 10AM-2PM,In-person
+8,Dr. Vinay Menon,Neurologist,DM Neurology,16,9123987654,NIMHANS,Bangalore,"Bannerghatta Road, Bangalore",Tue-Fri 9AM-12PM,Both
+9,Dr. Pooja Rathi,Psychiatrist,MD Psychiatry,11,9001122334,MindCare Clinic,Delhi,"Connaught Place, Delhi",Mon-Wed-Fri 4PM-7PM,Online
+10,Dr. Manoj Desai,ENT Specialist,MS ENT,9,9776655443,ENT Plus,Delhi,"Karol Bagh, Delhi",Tue-Sat 10AM-1PM,In-person
+11,Dr. Anjali Mehta,Cardiologist,MD,20,9332211009,AIIMS,Delhi,"AIIMS Campus, Delhi",Mon-Fri 9AM-3PM,Both
+12,Dr. Rohit Agarwal,Dentist,BDS,6,9556677889,Pearl Dental,Mumbai,"Bandra, Mumbai",Mon-Sat 11AM-2PM,In-person
+13,Dr. Sneha Nair,Orthopedic,MS Ortho,13,9665544332,Sparsh Hospital,Kolkata,"Park Street, Kolkata",Tue-Fri 5PM-9PM,Both
+14,Dr. Karthik Reddy,Dermatologist,MD,8,9443322110,Oliva Skin Clinic,Kolkata,"Salt Lake, Kolkata",Mon-Sat 10AM-1PM,Online
+15,Dr. Swati Bansal,Pediatrician,MD Pediatrics,10,9778899001,Cloudnine Hospital,Pune,"Shivaji Nagar, Pune",Mon-Fri 9AM-12PM,Both
+16,Dr. Vivek Gupta,General Physician,MBBS,4,9887766554,Care Clinic,Pune,"Kothrud, Pune",Daily 6PM-8PM,In-person
+17,Dr. Deepa Patil,Gynecologist,MD Gynecology,12,9334455667,Columbia Asia,Pune,"Hinjewadi, Pune",Mon-Wed-Fri 5PM-9PM,Both
+18,Dr. Rajesh Khanna,Neurologist,DM Neurology,18,9223344556,Max Healthcare,Delhi,"Saket, Delhi",Mon-Sat 10AM-4PM,Both
+19,Dr. Shalini Bose,Psychiatrist,MD Psychiatry,9,9881122334,MindSpace,Mumbai,"Powai, Mumbai",Tue-Fri 3PM-7PM,Online
+20,Dr. Nitin Saxena,ENT Specialist,MS ENT,7,9112233445,VoiceCare Clinic,Kolkata,"Howrah, Kolkata",Mon-Sat 11AM-2PM,In-person
